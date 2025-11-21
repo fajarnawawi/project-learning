@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# AWS
+.aws/
+credentials
+*.pem
+
+# Data files (project-specific)
+phase1-local-python/01-budget-tracker/budget.json
+phase1-local-python/04-csv-report-bot/data/
+phase1-local-python/04-csv-report-bot/reports/
+
+# Lambda deployment packages
+phase2-hybrid-cloud/*/package/
+phase2-hybrid-cloud/*/*.zip
+phase2-hybrid-cloud/*/lambda_deployment.zip
+phase2-hybrid-cloud/*/response.json
+phase2-hybrid-cloud/*/trust-policy.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
